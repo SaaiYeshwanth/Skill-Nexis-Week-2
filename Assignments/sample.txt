@@ -1,2 +1,2 @@
-Hello, I am a Python Noob.
+Hello, I am learning Python.
 Nice to meet you.
