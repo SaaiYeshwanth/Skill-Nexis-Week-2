@@ -1,0 +1,19 @@
+{
+    "Students":[
+        {
+            "Roll_Number": 123,
+            "Name": "ABC",
+            "Marks": 78
+        },
+        {
+            "Roll_Number": 456,
+            "Name": "DEF",
+            "Marks": 87
+        },
+        {
+            "Roll_Number": 789,
+            "Name": "GHI",
+            "Marks": 65
+        }
+    ]
+}
